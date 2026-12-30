@@ -1,16 +1,15 @@
-## Hi there 👋
+# Harsh Chaudhary
 
-<!--
-**harsh111-bit/harsh111-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior full-stack engineer with 4.5+ years building production web apps end to end:
+React, Next.js and SvelteKit front ends on Node.js and Go services with PostgreSQL.
+I lead a team of 4–6 web developers and work AI-native with Claude Code and Codex.
 
-Here are some ideas to get you started:
+- **Now:** Senior Software Engineer at PrashantAdvait Foundation: authorization,
+  a reporting framework behind 46 dashboards, and a CRM used by 300 agents
+- **Shipped:** Android and shared Kotlin features for the
+  [Acharya Prashant app](https://play.google.com/store/apps/details?id=org.acharyaprashant.apbooks) (5M+ downloads)
+- **Stack:** TypeScript · React · Next.js · SvelteKit · Node.js · Go · PostgreSQL · ClickHouse · Kotlin Multiplatform
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work lives in private company repositories; the contribution graph shows the activity.
+
+[LinkedIn](https://www.linkedin.com/in/harsh-chaudhary-a6a908195)
