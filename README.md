@@ -15,4 +15,4 @@ I lead a team of 4–6 web developers and work AI-native with Claude Code and Co
 
 Most of my work lives in private company repositories; the contribution graph shows the activity.
 
-[Portfolio](https://harsh111-bit.github.io) · [LinkedIn](https://www.linkedin.com/in/harsh-chaudhary-a6a908195)
+[Portfolio](https://harsh-chaudhary.com) · [LinkedIn](https://www.linkedin.com/in/harsh-chaudhary-a6a908195)
