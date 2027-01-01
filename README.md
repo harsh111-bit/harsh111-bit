@@ -13,6 +13,4 @@ I lead a team of 4–6 web developers and work AI-native with Claude Code and Co
   [safe-limit](https://github.com/harsh111-bit/safe-limit) (race-free rate limiting on npm), each with a live demo
 - **Stack:** TypeScript · React · Next.js · SvelteKit · Node.js · Go · PostgreSQL · ClickHouse · Kotlin Multiplatform
 
-Most of my work lives in private company repositories; the contribution graph shows the activity.
-
-[Portfolio](https://harsh-chaudhary.com) · [LinkedIn](https://www.linkedin.com/in/harsh-chaudhary-a6a908195)
+[LinkedIn](https://www.linkedin.com/in/harsh-chaudhary-a6a908195)
